@@ -1,0 +1,56 @@
+.markdown-section .yir-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 0 0 2rem;
+  padding: 0.85rem 0.85rem 0.85rem 1rem;
+  border: 1px solid #5c2f33;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #3b2326, var(--sidebar-bg) 70%);
+}
+
+.markdown-section .yir-banner p {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  color: var(--color-text);
+  line-height: 1.55;
+}
+
+.markdown-section .yir-banner strong {
+  color: var(--strong-color);
+}
+
+.markdown-section .yir-banner a {
+  text-decoration: none;
+}
+
+.yir-banner__icon {
+  flex: none;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.markdown-section .yir-banner__close {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #b5bac1;
+  cursor: pointer;
+}
+
+.markdown-section .yir-banner__close:hover {
+  background: rgb(255 255 255 / 8%);
+  color: #f2f3f5;
+}
+
+.markdown-section .yir-banner__close:focus-visible {
+  outline: 2px solid #b3bcff;
+  outline-offset: 2px;
+}
