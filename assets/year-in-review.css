@@ -1,0 +1,35 @@
+.markdown-section .yir-banner {
+  margin-top: 0;
+  padding-right: calc(25px + var(--callout-charm-size));
+}
+
+.markdown-section .yir-banner p {
+  margin: 0;
+}
+
+.markdown-section .yir-banner__close {
+  position: absolute;
+  top: 1rem;
+  right: 15px;
+  display: grid;
+  place-items: center;
+  width: var(--callout-charm-size);
+  height: var(--callout-charm-size);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--callout-charm-border-radius);
+  background: none;
+  color: var(--sidebar-link-color);
+}
+
+.markdown-section .yir-banner__close:hover {
+  outline: none;
+  background: var(--color-mono-2);
+  color: var(--strong-color);
+}
+
+.markdown-section .yir-banner__close:focus-visible {
+  outline: 3px solid #b3bcff;
+  outline-offset: 3px;
+}
