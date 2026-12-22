@@ -12,7 +12,6 @@
   <meta property="og:url" content="https://emojifier.js.org/discovery/">
   <meta property="og:image" content="https://emojifier.js.org/images/logo.png">
   <meta name="twitter:card" content="summary">
-  <link rel="canonical" href="https://emojifier.js.org/discovery/">
   <link rel="icon" href="/images/favicon.ico" sizes="any">
   <link rel="preconnect" href="https://emojifier-discovery.techdude.workers.dev">
   <style>
@@ -23,24 +22,6 @@
 <body>
   <iframe id="discovery" title="Emojifier Discovery" allow="clipboard-write"
     referrerpolicy="strict-origin-when-cross-origin"></iframe>
-  <script>
-    const DISCOVERY = 'https://emojifier-discovery.techdude.workers.dev';
-    const frame = document.getElementById('discovery');
-
-    // Open the page the address names, like #/emojis or #/servers?query=cat.
-    const asked = location.hash.slice(1);
-    const page = /^\/(servers|emojis)(\?|$)/.test(asked) ? asked : '/servers';
-    frame.src = DISCOVERY + '/discovery' + page;
-
-    // Discovery says which page it's on, so the address and tab title follow it.
-    addEventListener('message', (event) => {
-      if (event.origin !== DISCOVERY || event.source !== frame.contentWindow) return;
-      const { type, path, title } = event.data || {};
-      if (type !== 'discovery-page' || typeof path !== 'string' || !path.startsWith('/discovery/')) return;
-      const shown = path.slice('/discovery'.length);
-      history.replaceState(null, '', shown === '/servers' ? location.pathname : '#' + shown);
-      if (typeof title === 'string' && title) document.title = title;
-    });
-  </script>
+  <script src="/assets/discovery.js"></script>
 </body>
 </html>
